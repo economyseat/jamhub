@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:55:20+00:00",
+  "generated_at": "2026-11-30T18:07:57+00:00",
   "goose": [
     {
       "id": "b2HNB6PI96A",
@@ -13,7 +13,7 @@
     },
     {
       "id": "-jETIswWVCw",
-      "title": "Goose Live in Bellvue, CO 2026",
+      "title": "Goose Live at The Mish in Bellvue, CO 2026",
       "venue": "Goose Official · 2026-11-26",
       "date": "2026-11-26",
       "b": "g",
@@ -36,6 +36,16 @@
       "title": "Goose Live in St. Augustine, FL 2026 (Night 1)",
       "venue": "Goose Official · 2026-11-26",
       "date": "2026-11-26",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "juA4zaxBAr8",
+      "title": "Madhuvan - 11/21/26 Rochester, NY",
+      "venue": "Goose Official · 2026-11-25",
+      "date": "2026-11-25",
       "b": "g",
       "snip": false,
       "mix": false,
@@ -134,16 +144,6 @@
     {
       "id": "fn0zqF-guIE",
       "title": "Animal - 11/14/26 Uncasville, CT",
-      "venue": "Goose Official · 2026-11-20",
-      "date": "2026-11-20",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "XNN-fkwR6_A",
-      "title": "Goose 11/19/2026 Set I Preview Citizens Live at The Wylie, Pittsburgh, PA",
       "venue": "Goose Official · 2026-11-20",
       "date": "2026-11-20",
       "b": "g",
