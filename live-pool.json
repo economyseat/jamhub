@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-12T21:27:14+00:00",
+  "generated_at": "2026-12-13T20:47:22+00:00",
   "goose": [
+    {
+      "id": "LJtCOYu294Q",
+      "title": "Goose 12/12/2026 Set I Preview Goosemas Jim Whelan Boardwalk HallAtlantic City, NJ",
+      "venue": "Goose Official · 2026-12-13",
+      "date": "2026-12-13",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
     {
       "id": "WPPnQ62VRtY",
       "title": "Goose 12/11/2026 Set I Preview Goosemas Jim Whelan Boardwalk HallAtlantic City, NJ",
@@ -136,16 +146,6 @@
       "title": "\"The Old Man's Boat\" - 11/18/26 - John Paul Jones Arena (Charlottesville, VA)",
       "venue": "Goose Official · 2026-11-23",
       "date": "2026-11-23",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "hq8Trf_D0So",
-      "title": "Thatch → Dripfield - 11/20/26 Pittsburgh, PA",
-      "venue": "Goose Official · 2026-11-22",
-      "date": "2026-11-22",
       "b": "g",
       "snip": false,
       "mix": false,
@@ -584,8 +584,8 @@
       "live": true
     },
     {
-      "id": "H9J95PlPJJo",
-      "title": "Wolfman's Brother",
+      "id": "iDVfs4nM1UE",
+      "title": "Cities",
       "venue": "LivePhish · 2019-05-02",
       "date": "2019-05-02",
       "b": "p",
@@ -594,8 +594,8 @@
       "live": true
     },
     {
-      "id": "iDVfs4nM1UE",
-      "title": "Cities",
+      "id": "tDN6i64RcZI",
+      "title": "Jesus Just Left Chicago",
       "venue": "LivePhish · 2019-05-02",
       "date": "2019-05-02",
       "b": "p",
