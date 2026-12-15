@@ -1,6 +1,106 @@
 {
-  "generated_at": "2026-12-13T20:47:22+00:00",
+  "generated_at": "2026-12-15T00:15:48+00:00",
   "goose": [
+    {
+      "id": "_oYQYWLMEO0",
+      "title": "Goosemas 13 - Good Times // End Times - 12/11/2026 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "kKPnh8cEI3U",
+      "title": "MEDIA - 12/12/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "YtVaWfOHJZA",
+      "title": "Digital Love  → Dripfield - 12/12/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "WAvqWyNj9C4",
+      "title": "Madhuvan - 12/12/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "Cuiwa6YK7sY",
+      "title": "Into The Myst → Pancakes → Arcadia - 12/11/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "XwvKjw75zB0",
+      "title": "Good2B → ((satellite)) - 12/11/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "sOiBt1QDGP8",
+      "title": "Goosemas 13 - Where Is My Mind? → Crosseyed & Painless → (((postplace))) - 12/12/2026",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "FY7J9TRGp6I",
+      "title": "Walking On A Dream → Arrow → Fly Like An Eagle → Arrow - 12/11/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "d1smsuBiu8k",
+      "title": "(Don't Fear)The Reaper → Big Modern! - 12/12/26 Atlantic City, NJ",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "m_f5_iCwBYs",
+      "title": "Big Modern! → Enter Sandman → Big Modern! → Creatures - Atlantic City, NJ 12/12/26",
+      "venue": "Goose Official · 2026-12-14",
+      "date": "2026-12-14",
+      "b": "g",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
     {
       "id": "LJtCOYu294Q",
       "title": "Goose 12/12/2026 Set I Preview Goosemas Jim Whelan Boardwalk HallAtlantic City, NJ",
@@ -46,106 +146,6 @@
       "title": "Madhuvan - 11/21/26 Rochester, NY",
       "venue": "Goose Official · 2026-11-30",
       "date": "2026-11-30",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "VMmUNHd_n28",
-      "title": "Travelers → Elmeg The Wise - 11/21/26 Rochester, NY",
-      "venue": "Goose Official · 2026-11-30",
-      "date": "2026-11-30",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "b2HNB6PI96A",
-      "title": "Goose Live in Pittsburgh 2026 (Night 2)",
-      "venue": "Goose Official · 2026-11-27",
-      "date": "2026-11-27",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "-jETIswWVCw",
-      "title": "Goose Live at The Mish in Bellvue, CO 2026",
-      "venue": "Goose Official · 2026-11-26",
-      "date": "2026-11-26",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "n_1qx8Mv0ek",
-      "title": "Goose Live in Paris, France 2026",
-      "venue": "Goose Official · 2026-11-26",
-      "date": "2026-11-26",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "6fSRg2peV5E",
-      "title": "Goose Live in St. Augustine, FL 2026 (Night 1)",
-      "venue": "Goose Official · 2026-11-26",
-      "date": "2026-11-26",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "BzrhdAevkTg",
-      "title": "Dustin Hoffman - 11/11/26 Nashville, TN",
-      "venue": "Goose Official · 2026-11-24",
-      "date": "2026-11-24",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "oxnVsJf-qNA",
-      "title": "\"Wysteria Lane\" - 11/6/26 - Miller High Life Theatre (Milwaukee, WI)",
-      "venue": "Goose Official · 2026-11-23",
-      "date": "2026-11-23",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "WPCAi4KtdRM",
-      "title": "\"The W.S. Walcott Medicine Show\" (The Band) - 11/8/26 - Miller High Life Theatre (Milwaukee, WI)",
-      "venue": "Goose Official · 2026-11-23",
-      "date": "2026-11-23",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "E6QJEs9_X-U",
-      "title": "\"Bloodbuzz Ohio\" (The National) - 11/13/26 - Mohegan Sun (Uncasville, CT)",
-      "venue": "Goose Official · 2026-11-23",
-      "date": "2026-11-23",
-      "b": "g",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "PhHJKYv34CM",
-      "title": "\"The Old Man's Boat\" - 11/18/26 - John Paul Jones Arena (Charlottesville, VA)",
-      "venue": "Goose Official · 2026-11-23",
-      "date": "2026-11-23",
       "b": "g",
       "snip": false,
       "mix": false,
