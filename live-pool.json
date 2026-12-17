@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-16T16:37:43+00:00",
+  "generated_at": "2026-12-17T12:15:07+00:00",
   "goose": [
+    {
+      "id": "dpG42cb9EgA",
+      "title": "Goose 2026 Bliss Jams, Vol. 2: from Red Rocks to Goosemas | 2+ Hrs of Blissful Goose Improv",
+      "venue": "@jamsnips · 2026-12-17",
+      "date": "2026-12-17",
+      "b": "g",
+      "snip": true,
+      "mix": true,
+      "live": true
+    },
     {
       "id": "_oYQYWLMEO0",
       "title": "Goosemas 13 - Good Times // End Times - 12/11/2026 Atlantic City, NJ",
@@ -224,16 +234,6 @@
     {
       "id": "3ni2n6h56LY",
       "title": "Goose jam snips - 4/23/26 \"Red Bird\"",
-      "venue": "@jamsnips · 2026-04-27",
-      "date": "2026-04-27",
-      "b": "g",
-      "snip": true,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "BJ7ruyLbxeo",
-      "title": "Goose jam snips - 4/23/26 \"Tomorrow Never Knows\"",
       "venue": "@jamsnips · 2026-04-27",
       "date": "2026-04-27",
       "b": "g",
