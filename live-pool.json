@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-18T11:53:58+00:00",
+  "generated_at": "2026-12-19T11:23:56+00:00",
   "goose": [
+    {
+      "id": "G-3XFMeYYdg",
+      "title": "Goose Jam Snips: 2026 Fall and Winter Tour - Kansas City, Mohegan Sun, Goosemas 13",
+      "venue": "@jamsnips · 2026-12-19",
+      "date": "2026-12-19",
+      "b": "g",
+      "snip": true,
+      "mix": false,
+      "live": true
+    },
     {
       "id": "dpG42cb9EgA",
       "title": "Goose 2026 Bliss Jams, Vol. 2: from Red Rocks to Goosemas | 2+ Hrs of Blissful Goose Improv",
@@ -226,16 +236,6 @@
       "title": "Goose jam snips - 4/23/26 \"Jive Lee\"",
       "venue": "@jamsnips · 2026-04-29",
       "date": "2026-04-29",
-      "b": "g",
-      "snip": true,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "3ni2n6h56LY",
-      "title": "Goose jam snips - 4/23/26 \"Red Bird\"",
-      "venue": "@jamsnips · 2026-04-27",
-      "date": "2026-04-27",
       "b": "g",
       "snip": true,
       "mix": false,
