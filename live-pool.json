@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:48:13+00:00",
+  "generated_at": "2027-01-01T14:23:45+00:00",
   "goose": [
     {
       "id": "G-3XFMeYYdg",
@@ -244,6 +244,26 @@
   ],
   "phish": [
     {
+      "id": "N3Z4i-_oN0A",
+      "title": "Live from New York, NY 12/31/2026 Set II Opener",
+      "venue": "Phish Official · 2027-01-01",
+      "date": "2027-01-01",
+      "b": "p",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "u5NY86J3tOM",
+      "title": "Live from New York, NY 12/31/2026 Set I Opener",
+      "venue": "Phish Official · 2027-01-01",
+      "date": "2027-01-01",
+      "b": "p",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
       "id": "ao_jESi8ets",
       "title": "Live from New York, NY 12/30/2026 Set II Opener",
       "venue": "Phish Official · 2026-12-31",
@@ -388,26 +408,6 @@
       "title": "9/5/2026 - Free",
       "venue": "Phish Official · 2026-09-06",
       "date": "2026-09-06",
-      "b": "p",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "sWPsbj0iUW4",
-      "title": "9/5/2026 - Tweezer",
-      "venue": "Phish Official · 2026-09-06",
-      "date": "2026-09-06",
-      "b": "p",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "ggUooD6w314",
-      "title": "9/4/2026 - Down With Disease",
-      "venue": "Phish Official · 2026-09-05",
-      "date": "2026-09-05",
       "b": "p",
       "snip": false,
       "mix": false,
