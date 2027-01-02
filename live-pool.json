@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:23:45+00:00",
+  "generated_at": "2027-01-02T12:55:13+00:00",
   "goose": [
     {
       "id": "G-3XFMeYYdg",
@@ -244,6 +244,26 @@
   ],
   "phish": [
     {
+      "id": "QiIobGkaT8Y",
+      "title": "Live from New York, NY 1/1/2027 Set II Opener",
+      "venue": "Phish Official · 2027-01-02",
+      "date": "2027-01-02",
+      "b": "p",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
+      "id": "yN8oHKGA8vs",
+      "title": "Live from New York, NY 1/1/2027 Set I Opener",
+      "venue": "Phish Official · 2027-01-02",
+      "date": "2027-01-02",
+      "b": "p",
+      "snip": false,
+      "mix": false,
+      "live": true
+    },
+    {
       "id": "N3Z4i-_oN0A",
       "title": "Live from New York, NY 12/31/2026 Set II Opener",
       "venue": "Phish Official · 2027-01-01",
@@ -391,26 +411,6 @@
       "b": "p",
       "snip": true,
       "mix": true,
-      "live": true
-    },
-    {
-      "id": "_Y7MPHln624",
-      "title": "9/6/2026 - Light → Everything's Right",
-      "venue": "Phish Official · 2026-09-09",
-      "date": "2026-09-09",
-      "b": "p",
-      "snip": false,
-      "mix": false,
-      "live": true
-    },
-    {
-      "id": "WXMrWwb5kOI",
-      "title": "9/5/2026 - Free",
-      "venue": "Phish Official · 2026-09-06",
-      "date": "2026-09-06",
-      "b": "p",
-      "snip": false,
-      "mix": false,
       "live": true
     },
     {
